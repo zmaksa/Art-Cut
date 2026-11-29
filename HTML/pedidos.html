@@ -5,10 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Art cut: hacer un pedido.</title>
+    <!-- Conectar fuente título -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap"
         rel="stylesheet" />
+    <!-- Fuente del texto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- conecrat css -->
     <link rel="stylesheet" href="/CSS/generals.css">
     <link rel="stylesheet" href="/CSS/pedidos.css">
     <!-- ENSEÑA AL NAVEGADOR DÓNDE ENCONTRAR LAS LIBRERÍAS DE FIREBASE (no sé si lo use) -->
@@ -34,11 +42,11 @@
 
         <form method="post">
             <div>
-                <label for="nombreDelUsuario">Escriba su nombre.</label>
+                <label for="nombreDelUsuario">Nombre completo *</label>
                 <input id="nombreDelUsuario" type="text">
             </div>
             <div>
-                <label for="logoImagen">Imagen del logo.</label>
+                <label for="logoImagen">Imagen de su logo</label>
                 <input id="logoImagen" type="file" accept="image/*,application/pdf">
             </div>
             <div>

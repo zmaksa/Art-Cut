@@ -51,12 +51,13 @@ h6 {
   font-style: normal;
   font-variation-settings: "wdth" 100;
 }
+
 h2,
 h3,
 h4,
 h5,
-h6{
-  color:#FAFAF5;
+h6 {
+  color: #FAFAF5;
 }
 
 /* FIN FUENTE TEXTOS EGNERALEs */
@@ -73,10 +74,21 @@ html {
   scroll-behavior: smooth;
 }
 
+nav{
+  gap: 20px;
+  display:flex;
+}
+
 body {
   color: #fff5dd;
   background-color: #100a00;
-  position: relative;
+  margin:0;
+  padding:20px;
+}
+
+main {
+  max-width: 1400px;
+  margin: auto;
 }
 
 

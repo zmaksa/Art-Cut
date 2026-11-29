@@ -19,20 +19,44 @@ header {
     margin-top: 10px;
     object-fit: contain;
 }
-form{
-    display:flex;
+
+form {
+    display: flex;
     flex-direction: column;
     text-align: left;
     justify-content: left;
     margin: 40px auto;
     padding: 20px;
-    gap:20px;
+    gap: 20px;
     width: 100%;
-    border:1px solid #FFF5DD;
-    max-width: 950px;;
+    border: 1px solid #FFF5DD;
+    max-width: 950px;
+    border-radius: 8px;
+
+    /* fuente */
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    /*  */
+
+    box-shadow: 0 0 16px #FFF5DD;
+    background-color: #080500;
 }
-form div{
+
+form div {
     display: flex;
     flex-direction: column;
-    gap:8px;
+    gap: 8px;
+}
+
+input[type="text"] {
+    padding: 0.6rem;
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    border-radius: 8px;
 }
