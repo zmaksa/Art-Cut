@@ -16,19 +16,56 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
 
+
+    <!-- Fuentes de los diseños -->
+
+    <!-- Fuente rubik redonda -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <!-- Fuente Pacifico -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <!-- Playfair display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <!-- Anton -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+
+
+
     <!-- conectar css -->
     <link rel="stylesheet" href="../CSS/generals.css">
     <link rel="stylesheet" href="../CSS/generardiseno.css">
+
+
+    <!-- Conectar el JS -->
+    <script src="../JavaScript/disenos.js" defer></script>
 </head>
 
 <body>
     <header>
         <h1 class="tinos-bold"><span class="texto-luz">Art Cut</span></h1>
         <p><span class="tinos-regular-italic texto-luz">Anuncios luminosos</span></p>
-        <h2>Crea un diseño</h2>
+        <h2>Crea un diseño</h2>detrás
     </header>
     <main>
         <section>
+
+            <!-- Vista previa del diseño -->
+            <div id="vistaPrevia">
+                <div class="marcoCanvas">
+                    <canvas id="lienzo" width="600" height="400"></canvas>
+                </div>
+                <button type="button" id="btnDescargar">Descargar diseño</button>
+            </div>
+
             <!-- Controles de diseño -->
             <div id="panelControles">
                 <h3>Llena los siguientes campos para generar tu diseño.</h3>
@@ -44,20 +81,52 @@
                 </fieldset>
                 <div id="controlTexto">
                     <label for="inputTexto">Ingrese el texto que quiere ver en su diseño.</label>
-                    <input type="text" id="inputTexto" placeholder="Art Cut">
+                    <input type="text" id="inputTexto" placeholder="Art Cut" value="Art Cut">
+                    <fieldset>
+                        <legend>Elija la fuente de su texto.</legend>
+                        <label for="fuenteTinos" class="tinos-bold"><input id="fuenteTinos" type="radio"
+                                name="eligeFuente" value="'Tinos', sans-serif" checked>Tinos</label>
+                        <label for="fuenteRubik" class="rubik"><input id="fuenteRubik" type="radio" name="eligeFuente"
+                                value="Rubik, sans-serif">Rubik</label>
+                        <label for="fuentepacifico" class="pacifico-regular"><input id="fuentepacifico" type="radio"
+                                name="eligeFuente" value="'Pacifico', sans-serif">Pacifico</label>
+                        <label for="fuenteanton" class="anton-regular"><input id="fuenteanton" type="radio"
+                                name="eligeFuente" value="'Anton', sans-serif">Anton</label>
+                    </fieldset>
                 </div>
                 <div id="controlImagen">
-                    
+                    <label for="inputImagen">Sube tu imagen o logotipo:</label>
+                    <input type="file" id="inputImagen" accept="image/*">
+                </div>
+                <div id="controlesGenerales">
+                    <div id="controlColor">
+                        <label for="colorDiseño">Ingrese el color del que quiere la superficie.</label>
+                        <input type="color" id="colorDiseño" value="#808080">
+                    </div>
+                    <div id="controlMedida">
+                        <fieldset>
+                            <legend>Elija la unidad de medida de su diseño.</legend>
+                            <label for="centimetros"><input id="centimetros" type="radio" name="unidad" checked required
+                                    value="cm">Centímetros (cm)</label>
+                            <label for="metros"><input id="metros" type="radio" name="unidad" required value="m">Metros
+                                (m)</label>
+                            <label for="pulgadas"><input id="pulgadas" type="radio" name="unidad" required
+                                    value="in">Pulgadas (in)</label>
+                        </fieldset>
+                    </div>
+                    <div id="controlLED">
+                        <fieldset>
+                            <legend>¿Tu diseño usará luces LED?</legend>
+                            <label for="lucesLED">
+                                <input id="lucesLED" type="checkbox">Colocar luces LED detrás de las letras</label>
+                            <div>
+                                <label for="colorLed">Color de la luz LED:</label>
+                                <input type="color" id="colorLed" value="#ed3d3d">
+                            </div>
+                        </fieldset>
+                    </div>
                 </div>
             </div>
-
-            <!-- Vista previa del diseño -->
-            <div id="vistaPrevia">
-                <div class="marcoCanvas">
-                    <canvas id="lienzo" width="600" height="400"></canvas>
-                </div>
-            </div>
-
         </section>
     </main>
 

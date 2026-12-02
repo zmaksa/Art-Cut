@@ -1,0 +1,227 @@
+.rubik {
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.tinos-regular {
+    font-family: "Tinos", serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.pacifico-regular {
+    font-family: "Pacifico", cursive;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.playfair-display {
+    font-family: "Playfair Display", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.anton-regular {
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+
+/*  terminan fuentes comeinza tarjetas */
+
+
+
+main section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    color: #FFF5DD;
+}
+
+#panelControles {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 20px;
+    gap: 20px;
+    border: 1px solid #FAFAF5;
+    border-radius: 8px;
+    background-color: #1A1205;
+}
+
+#panelControles h3 {
+    margin: 0;
+    color: #FFB300;
+}
+
+#panelControles div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+#panelControles fieldset {
+    border: 1px solid #593E00;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+#panelControles legend {
+    color: #FAFAF5;
+    padding: 0 6px;
+}
+
+#panelControles label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+#panelControles input[type="radio"],
+#panelControles input[type="checkbox"] {
+    accent-color: #FFB300;
+    cursor: pointer;
+}
+
+#panelControles input[type="text"] {
+    font-size: medium;
+    padding: 0.6rem;
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    border-radius: 8px;
+    background-color: #261B0A;
+    color: #FFF5DD;
+    border: 2px solid #593E00;
+    margin-bottom: 10px;
+}
+
+#panelControles input[type="text"]:focus {
+    outline: none;
+    border-color: #FFB300;
+}
+
+#panelControles input[type="file"] {
+    padding: 0.6rem;
+    border-radius: 8px;
+    background-color: #261B0A;
+    color: #FFF5DD;
+    border: 1px solid #593E00;
+}
+
+#panelControles input[type="file"]::file-selector-button {
+    background-color: #FFB300;
+    color: #100A00;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-weight: 500;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+#panelControles input[type="color"] {
+    width: 60px;
+    height: 36px;
+    border: 2px solid #593E00;
+    border-radius: 8px;
+    background-color: #261B0A;
+    cursor: pointer;
+}
+
+
+#vistaPrevia {
+    width: 100%;
+    box-sizing: border-box;
+    position: relative;
+    top: 10px;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #FAFAF5;
+    border-radius: 8px;
+    background-color: #1A1205;
+}
+
+.marcoCanvas {
+    width: 100%;
+    background-color: #100A00;
+    border: 1px solid #593E00;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#lienzo {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+#btnDescargar {
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    font-size: large;
+    background: linear-gradient(67deg, #ff8400, #ffb300);
+    border: 2px solid rgba(255, 179, 0, 0.596);
+    border-radius: 5px;
+    color: #f9f8f6;
+    padding: 20px 16px;
+    width: 100%;
+}
+
+#btnDescargar:hover {
+    opacity: 0.9;
+    border: 2px dotted rgb(253, 242, 160);
+}
+
+#btnDescargar:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    border: 2px solid rgba(255, 179, 0, 0.25);
+}
+
+#btnDescargar:not(:disabled) {
+    cursor: pointer;
+}
+
+
+#controlTexto,
+#controlImagen {
+    min-height: 198.2px;
+    justify-content: center;
+    padding: 14px;
+    border: 1px solid #593E00;
+    border-radius: 8px;
+    background-color: #100A00;
+}
