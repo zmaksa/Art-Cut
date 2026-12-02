@@ -1,6 +1,14 @@
 /* 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
 */
+/* Paleta de colores
 
+100A00 negro
+FFB300 amarillo
+
+FFF5DD
+FAFAF5
+
+*/
 /* 1111111111111111111111111111111111111111111111111111111111111111111111111111111111111 */
 
 /*    2--.ENCABEZADO    */
@@ -29,7 +37,7 @@ form {
     padding: 20px;
     gap: 20px;
     width: 100%;
-    border: 1px solid #FFF5DD;
+    border: 1px solid #FAFAF5;
     max-width: 950px;
     border-radius: 8px;
 
@@ -41,8 +49,8 @@ form {
     font-variation-settings: "wdth" 100;
     /*  */
 
-    box-shadow: 0 0 16px #FFF5DD;
-    background-color: #080500;
+    /* box-shadow: 0 0 16px #FFF5DD; */
+    background-color: #1A1205;
 }
 
 form div {
@@ -52,6 +60,7 @@ form div {
 }
 
 input[type="text"] {
+    font-size: medium;
     padding: 0.6rem;
     font-family: "Noto Sans", sans-serif;
     font-optical-sizing: auto;
@@ -59,4 +68,38 @@ input[type="text"] {
     font-style: normal;
     font-variation-settings: "wdth" 100;
     border-radius: 8px;
+    background-color: #261B0A;
+    color: #FFF5DD;
+    border-color: #593E00;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #FFB300;
+}
+
+input[type="file"] {
+    background-color: #261B0A;
+    color: #FFF5DD;
+}
+
+input[type="file"]::file-selector-button {
+
+    font-family: "Noto Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    font-size: large;
+
+    background: linear-gradient(67deg, #ff8400, #ffb300);
+    border: 2px solid rgba(255, 179, 0, 0.596);
+    border-radius: 5px;
+    color: #f9f8f6;
+    padding: 20px 16px;
+}
+
+input[type="file"]::file-selector-button:hover {
+    opacity: 0.9;
+    border: 2px dotted rgb(253, 242, 160);
 }
