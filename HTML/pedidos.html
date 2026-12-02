@@ -25,24 +25,23 @@
     <header>
         <h1 class="tinos-bold"><span class="texto-luz">Art Cut</span></h1>
         <p><span class="tinos-regular-italic texto-luz">Anuncios luminosos</span></p>
-        <h2>Hacer un pedido.</h2>
+        <h2>Escríbenos un mensaje.</h2>
     </header>
     <main>
 
         <form method="post">
+            <h3>Llena estos datos para hablar con nosotros.</h3>
             <div>
                 <label for="nombreDelUsuario">Nombre completo *</label>
-                <input id="nombreDelUsuario" type="text">
+                <input id="nombreDelUsuario" type="text" placeholder="Escriba su nombre aquí." required>
             </div>
             <div>
-                <label for="logoImagen">Imagen de su logo</label>
-                <input id="logoImagen" type="file" accept="image/*,application/pdf">
+                <label for="asuntoMensaje">Asunto del mensaje *</label>
+                <input id="asuntoMensaje" type="text"
+                    placeholder="¡¡Hola!! quiero hacer un pedido, esta es mi situación..." required>
             </div>
             <div>
-                <img id="vistaPreviaLogo" alt="Vista previa del logo">
-            </div>
-            <div>
-                <button type="submit" id="btnWhatsApp">Enviar pedido por WhatsApp</button>
+                <button type="submit" id="btnWhatsApp">Enviar mensaje desde WhatsApp</button>
             </div>
         </form>
     </main>

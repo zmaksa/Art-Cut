@@ -1,0 +1,30 @@
+
+/* Código hecho por mya */
+.error-title {
+    color: #FFB300;
+    font-size: 80px;
+    font-weight: bold;
+    font-family:'Courier New', Courier, monospace;
+}
+.error-subtitle {
+    color: #FAFAF5;
+    font-size: 30px;
+    font-weight: bold;
+    font-family:'Courier New', Courier, monospace;
+}
+.error-message {
+    color: #FAFAF5;
+    font-size: 20px;
+    font-family: 'courier new', Courier, monospace;
+}
+body{
+    background-color:#100a00;
+    text-align: center;
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.error-container {
+    margin-top: 50px;
+}
