@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Art cut: hacer un pedido.</title>
+    <title>Art cut: contactar por WhatsApp</title>
     <!-- Conectar fuente título -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -19,33 +19,41 @@
     <!-- conecrat css -->
     <link rel="stylesheet" href="../CSS/generals.css">
     <link rel="stylesheet" href="../CSS/pedidos.css">
+    <!-- Conectar JS -->
+    <script src="../JavaScript/pedidos.js" defer></script>
 </head>
 
 <body>
+    <!-- Cabecera -->
     <header>
         <h1 class="tinos-bold"><span class="texto-luz">Art Cut</span></h1>
         <p><span class="tinos-regular-italic texto-luz">Anuncios luminosos</span></p>
         <h2>Escríbenos un mensaje.</h2>
     </header>
+    <!-- Contenido principal -->
     <main>
-
         <form method="post">
             <h3>Llena estos datos para hablar con nosotros.</h3>
             <div>
-                <label for="nombreDelUsuario">Nombre completo *</label>
+                <label for="nombreDelUsuario">Nombre completo <span class="indicaRequired">*</span></label>
                 <input id="nombreDelUsuario" type="text" placeholder="Escriba su nombre aquí." required>
             </div>
             <div>
-                <label for="asuntoMensaje">Asunto del mensaje *</label>
+                <label for="asuntoMensaje">Asunto del mensaje <span class="indicaRequired">*</span></label>
                 <textarea id="asuntoMensaje" rows="4"
-                    placeholder="¡¡Hola!! quiero hacer un pedido, esta es mi situación..." required></textarea>
+                    placeholder="¡¡Hola!! quiero hacer un pedido, esta es mi situación... Quiero encargar un letrero..."
+                    required></textarea>
             </div>
             <div>
-                <button type="submit" id="btnWhatsApp">Enviar mensaje desde WhatsApp</button>
+                <button type="submit" id="btnWhatsApp" disabled>Enviar mensaje desde WhatsApp</button>
             </div>
         </form>
     </main>
-    <script src="../JavaScript/pedidos.js" defer></script>
+    <!-- Pie de página -->
+    <footer>
+        <p>Jairo Figueroa - 633 333 9696 - art_cut14@hotmail.com - calle 5 y Ave 25, Agua Prieta, Mexico
+        </p>
+    </footer>
 </body>
 
 </html>

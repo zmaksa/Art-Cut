@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Cut: generador de diseños</title>
+    <!-- Conectar fuente título -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet" />
+    <!-- Fuente del texto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- conectar css -->
+    <link rel="stylesheet" href="../CSS/generals.css">
+    <link rel="stylesheet" href="../CSS/generardiseno.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="tinos-bold"><span class="texto-luz">Art Cut</span></h1>
+        <p><span class="tinos-regular-italic texto-luz">Anuncios luminosos</span></p>
+        <h2>Crea un diseño</h2>
+    </header>
+    <main>
+        <section>
+            <!-- Controles de diseño -->
+            <div id="panelControles">
+                <h3>Llena los siguientes campos para generar tu diseño.</h3>
+                <fieldset>
+                    <legend>¿Con qué quiere generar su diseño?</legend>
+                    <label><input type="radio" name="seraImgOTxt" value="texto" checked required> Texto</label>
+                    <label><input type="radio" name="seraImgOTxt" value="imagen" required> Imagen</label>
+                </fieldset>
+                <fieldset>
+                    <legend>¿Su diseño será en 2D o 3D?</legend>
+                    <label><input type="radio" name="sera2Do3D" value="en3D" checked required>3D</label>
+                    <label><input type="radio" name="sera2Do3D" value="en2D" required>2D</label>
+                </fieldset>
+                <div id="controlTexto">
+                    <label for="inputTexto">Ingrese el texto que quiere ver en su diseño.</label>
+                    <input type="text" id="inputTexto" placeholder="Art Cut">
+                </div>
+                <div id="controlImagen">
+                    
+                </div>
+            </div>
+
+            <!-- Vista previa del diseño -->
+            <div id="vistaPrevia">
+                <div class="marcoCanvas">
+                    <canvas id="lienzo" width="600" height="400"></canvas>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Jairo Figueroa - 633 333 9696 - art_cut14@hotmail.com - calle 5 y Ave 25, Agua Prieta, Mexico</p>
+    </footer>
+</body>
+
+</html>

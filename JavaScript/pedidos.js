@@ -4,7 +4,19 @@
 const form = document.querySelector('form');
 const inputNombre = document.getElementById('nombreDelUsuario');
 const inputAsunto = document.getElementById('asuntoMensaje');
+const btnWhatsApp = document.getElementById('btnWhatsApp');
 const telefono = '526331194536';
+
+// Activa o desactiva el botón según si ambos campos tienen texto
+function validarCampos() {
+    const nombreValido = inputNombre.value.trim() !== '';
+    const asuntoValido = inputAsunto.value.trim() !== '';
+    btnWhatsApp.disabled = !(nombreValido && asuntoValido);
+}
+
+inputNombre.addEventListener('input', validarCampos);
+inputAsunto.addEventListener('input', validarCampos);
+validarCampos(); // Ejecuta al cargar (útil si el navegador autocompleta los campos)
 
 // pa poner buen día/tarde/noche
 function obtenerSaludo() {
@@ -21,11 +33,6 @@ form.addEventListener('submit', (e) => {
     const asunto = inputAsunto.value.trim();
 
     if (!nombre || !asunto) return;
-
-    const horaDia = new Date().toLocaleTimeString([], {
-        hour: '2-digit',
-        minute: '2-digit'
-    });
 
     const mensaje = [
         `${obtenerSaludo()}, me comunico desde su página web.`,

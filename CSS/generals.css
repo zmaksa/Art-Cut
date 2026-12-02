@@ -35,7 +35,7 @@ FAFAF5
 
 
 
-/*    FIN FUENTE TÍTULOs--  */
+/*    FIN FUENTE TÍTULOs--                          ///*/
 
 /* FUENTE DE LOS TEXTOS GENERALES */
 
@@ -60,7 +60,7 @@ h6 {
   color: #FAFAF5;
 }
 
-/* FIN FUENTE TEXTOS EGNERALEs */
+/* FIN FUENTE TEXTOS EGNERALEs                           ///*/
 
 
 /*    --1.GENERAL    */
@@ -84,11 +84,19 @@ body {
   background-color: #100a00;
   margin: 0;
   padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
 }
 
 main {
   max-width: 1400px;
-  margin: auto;
+  width: 100%;
+  margin: 0 auto;
+  flex: 1;
+
 }
 
 img {
@@ -96,7 +104,6 @@ img {
   height: auto;
   display: block;
 }
-
 
 
 .justificado {
@@ -124,4 +131,25 @@ h1 {
     0 0 55px rgba(255, 179, 0, 0.15);
 }
 
-/* fin encabezado */
+header {
+  text-align: center;
+}
+
+/* fin encabezado                       ////*/
+
+/* Pie página */
+footer {
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+}
+footer {
+  text-align: center;
+}
+
+footer p {
+  font-size: 0.9rem;
+}
+
+
+/* fin pi epagina                           ///*/

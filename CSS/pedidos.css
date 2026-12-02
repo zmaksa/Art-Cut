@@ -100,3 +100,18 @@ button:hover {
     opacity: 0.9;
     border: 2px dotted rgb(253, 242, 160);
 }
+
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    border: 2px solid rgba(255, 179, 0, 0.25);
+}
+
+button:not(:disabled) {
+    cursor: pointer;
+}
+
+.indicaRequired{
+    color:#FF5A36;
+    font-weight: 767;
+}
