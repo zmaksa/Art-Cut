@@ -53,7 +53,7 @@
     <header>
         <h1 class="tinos-bold"><span class="texto-luz">Art Cut</span></h1>
         <p><span class="tinos-regular-italic texto-luz">Anuncios luminosos</span></p>
-        <h2>Crea un diseño</h2>detrás
+        <h2>Crea un diseño</h2>
     </header>
     <main>
         <section>
@@ -64,6 +64,17 @@
                     <canvas id="lienzo" width="600" height="400"></canvas>
                 </div>
                 <button type="button" id="btnDescargar">Descargar diseño</button>
+                <div id="controlMedida">
+                    <fieldset>
+                        <legend>Elija la unidad de medida de su diseño.</legend>
+                        <label for="centimetros"><input id="centimetros" type="radio" name="unidad" checked required
+                                value="cm">Centímetros (cm)</label>
+                        <label for="metros"><input id="metros" type="radio" name="unidad" required value="m">Metros
+                            (m)</label>
+                        <label for="pulgadas"><input id="pulgadas" type="radio" name="unidad" required
+                                value="in">Pulgadas (in)</label>
+                    </fieldset>
+                </div>
             </div>
 
             <!-- Controles de diseño -->
@@ -101,18 +112,7 @@
                 <div id="controlesGenerales">
                     <div id="controlColor">
                         <label for="colorDiseño">Ingrese el color del que quiere la superficie.</label>
-                        <input type="color" id="colorDiseño" value="#808080">
-                    </div>
-                    <div id="controlMedida">
-                        <fieldset>
-                            <legend>Elija la unidad de medida de su diseño.</legend>
-                            <label for="centimetros"><input id="centimetros" type="radio" name="unidad" checked required
-                                    value="cm">Centímetros (cm)</label>
-                            <label for="metros"><input id="metros" type="radio" name="unidad" required value="m">Metros
-                                (m)</label>
-                            <label for="pulgadas"><input id="pulgadas" type="radio" name="unidad" required
-                                    value="in">Pulgadas (in)</label>
-                        </fieldset>
+                        <input type="color" id="colorDiseño" value="#FFB300">
                     </div>
                     <div id="controlLED">
                         <fieldset>
@@ -121,7 +121,7 @@
                                 <input id="lucesLED" type="checkbox">Colocar luces LED detrás de las letras</label>
                             <div>
                                 <label for="colorLed">Color de la luz LED:</label>
-                                <input type="color" id="colorLed" value="#ed3d3d">
+                                <input type="color" id="colorLed" value="#F8E45C">
                             </div>
                         </fieldset>
                     </div>

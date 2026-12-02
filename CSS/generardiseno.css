@@ -66,18 +66,21 @@ main section {
     background-color: #1A1205;
 }
 
-#panelControles h3 {
+#panelControles h3,
+#vistaPrevia h3 {
     margin: 0;
     color: #FFB300;
 }
 
-#panelControles div {
+#panelControles div,
+#vistaPrevia div:not(.marcoCanvas) {
     display: flex;
     flex-direction: column;
     gap: 8px;
 }
 
-#panelControles fieldset {
+#panelControles fieldset,
+#vistaPrevia fieldset {
     border: 1px solid #593E00;
     border-radius: 8px;
     padding: 12px;
@@ -86,12 +89,14 @@ main section {
     gap: 14px;
 }
 
-#panelControles legend {
+#panelControles legend,
+#vistaPrevia legend {
     color: #FAFAF5;
     padding: 0 6px;
 }
 
-#panelControles label {
+#panelControles label,
+#vistaPrevia label {
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -99,12 +104,14 @@ main section {
 }
 
 #panelControles input[type="radio"],
-#panelControles input[type="checkbox"] {
+#panelControles input[type="checkbox"],
+#vistaPrevia input[type="radio"] {
     accent-color: #FFB300;
     cursor: pointer;
 }
 
-#panelControles input[type="text"] {
+#panelControles input[type="text"],
+#vistaPrevia input[type="number"] {
     font-size: medium;
     padding: 0.6rem;
     font-family: "Noto Sans", sans-serif;
@@ -119,7 +126,8 @@ main section {
     margin-bottom: 10px;
 }
 
-#panelControles input[type="text"]:focus {
+#panelControles input[type="text"]:focus,
+#vistaPrevia input[type="number"]:focus {
     outline: none;
     border-color: #FFB300;
 }
@@ -152,15 +160,14 @@ main section {
     cursor: pointer;
 }
 
-
 #vistaPrevia {
     width: 100%;
     box-sizing: border-box;
     position: relative;
-    top: 10px;
     z-index: 10;
     display: flex;
     flex-direction: column;
+    text-align: left;
     gap: 20px;
     padding: 20px;
     border: 1px solid #FAFAF5;
@@ -215,7 +222,6 @@ main section {
     cursor: pointer;
 }
 
-
 #controlTexto,
 #controlImagen {
     min-height: 198.2px;
@@ -224,4 +230,8 @@ main section {
     border: 1px solid #593E00;
     border-radius: 8px;
     background-color: #100A00;
+}
+
+#controlLED fieldset{
+    height: 113px;
 }
