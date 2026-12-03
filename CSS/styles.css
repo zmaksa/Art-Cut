@@ -85,6 +85,7 @@ a:hover {
 .ventanaCarrusel {
   overflow: hidden;
   flex: 1;
+  padding: 0 7.5%;
 }
 
 .mostrarCarrusel {
@@ -94,7 +95,7 @@ a:hover {
 }
 
 .imagenTrabajo {
-  width: 85%;
+  width: 100%;
   aspect-ratio: 5 / 4;
   object-fit: cover;
   flex-shrink: 0;
