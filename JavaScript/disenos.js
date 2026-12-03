@@ -84,7 +84,7 @@ function actualizarInterfaz() {
         controlImagen.style.display = "flex";
     }
 
-    contenedorColorLed.style.display = lucesLED.checked ? "flex" : "none";
+    contenedorColorLed.style.visibility = lucesLED.checked ? "flex" : "none";
     dibujar();
 }
 
@@ -265,3 +265,4 @@ colorLed.addEventListener("input", dibujar);
 document.fonts.ready.then(() => {
     actualizarInterfaz();
 });
+

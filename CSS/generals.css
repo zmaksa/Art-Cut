@@ -105,9 +105,12 @@ img {
   display: block;
 }
 
-
 .justificado {
   text-align: justify;
+}
+
+.a-la-izquierda{
+  text-align: left;
 }
 
 /*    FIN PUNTO 1--    */
