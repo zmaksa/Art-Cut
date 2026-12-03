@@ -7,7 +7,7 @@ const inputAsunto = document.getElementById('asuntoMensaje');
 const btnWhatsApp = document.getElementById('btnWhatsApp');
 const telefono = '526333339696';
 
-// Activa o desactiva el botón según si ambos campos tienen texto
+// Activa o desactiva el botón dependiendosi tienen texto
 function validarCampos() {
     const nombreValido = inputNombre.value.trim() !== '';
     const asuntoValido = inputAsunto.value.trim() !== '';
@@ -16,7 +16,7 @@ function validarCampos() {
 
 inputNombre.addEventListener('input', validarCampos);
 inputAsunto.addEventListener('input', validarCampos);
-validarCampos(); // Ejecuta al cargar (útil si el navegador autocompleta los campos)
+validarCampos(); // Ejecuta al cargar 
 
 // pa poner buen día/tarde/noche
 function obtenerSaludo() {
@@ -40,6 +40,6 @@ form.addEventListener('submit', (e) => {
         `Asunto: ${asunto}`
     ].join('\n');
 
-    const url = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
-    window.open(url, '_blank', 'noopener,noreferrer');
+    const url = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;//guarda el mensaje dentro del enlace para mandarllo más fácil
+    window.open(url, '_blank', 'noopener,noreferrer');//abrir wasap
 });

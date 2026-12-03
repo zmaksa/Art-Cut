@@ -28,11 +28,11 @@ function reiniciarIntervalo() {
 }
 btnAvanzar.addEventListener("click", () => {
     siguienteImagen();
-    reiniciarIntervalo();
+    clearInterval(intervalo)
 });
 
 btnRetroceder.addEventListener("click", () => {
     indice = (indice - 1 + fotos.length) % fotos.length;
     actualizarCarrusel();
-    reiniciarIntervalo();
+    clearInterval(intervalo)
 });
