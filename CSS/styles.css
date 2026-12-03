@@ -105,8 +105,9 @@ a:hover {
 
 .avanzarCarrusel,
 .retrocederCarrusel {
-  background-color: #322200;
+  background-color: #261B0A;
   padding: 0 30px;
+  color: #FFB300;
 }
 
 .retrocederCarrusel {
@@ -121,6 +122,8 @@ a:hover {
 .retrocederCarrusel:hover {
   opacity: 0.9;
   border: 2px dotted rgb(253, 242, 160);
+  background-color: #FFB300;
+  color: #100A00;
 }
 
 
@@ -144,5 +147,11 @@ a:hover {
 
   .avanzarCarrusel {
     right: 20px;
+  }
+
+  .imagenTrabajo {
+    width: 90%;
+    aspect-ratio: 4 / 5;
+    min-height: 380px;
   }
 }
