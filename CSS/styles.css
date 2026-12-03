@@ -152,6 +152,6 @@ a:hover {
   .imagenTrabajo {
     width: 90%;
     aspect-ratio: 4 / 5;
-    min-height: 380px;
+    /* min-height: 380px; */
   }
 }
