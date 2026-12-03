@@ -43,28 +43,29 @@ function detenerCarrusel() {
     intervalo = null;
 }
 
-let inicioX = 0;
-let finX = 0;
-const umbralDeslizar = 50;
+// let inicioX = 0;
+// let finX = 0;
+// const umbralDeslizar = 50;
 
 // para que deslice en moviles
-const zonaTactil = carrusel.parentElement || carrusel;
+// const zonaTactil = carrusel.parentElement || carrusel;
 
-zonaTactil.addEventListener("touchstart", (e) => {
-    inicioX = e.touches[0].clientX;
-}, { passive: true });
+// zonaTactil.addEventListener("touchstart", (e) => {
+//     inicioX = e.touches[0].clientX;
+// }, { passive: true });
 
-zonaTactil.addEventListener("touchend", (e) => {
-    finX = e.changedTouches[0].clientX;
-    const diferencia = finX - inicioX;
+// zonaTactil.addEventListener("touchend", (e) => {
+//     finX = e.changedTouches[0].clientX;
+//     const diferencia = finX - inicioX;
 
-    if (Math.abs(diferencia) > umbralDeslizar) {
-        if (diferencia < 0) {
-            siguienteImagen();
-        } else {
-            indice = (indice - 1 + fotos.length) % fotos.length;
-            actualizarCarrusel();
-        }
-        detenerCarrusel();
-    }
-}, { passive: true });
+//     if (Math.abs(diferencia) > umbralDeslizar) {
+//         if (diferencia < 0) {
+//             siguienteImagen();
+//         } else {
+//             indice = (indice - 1 + fotos.length) % fotos.length;
+//             actualizarCarrusel();
+//         }
+//         detenerCarrusel();
+//     }
+// }, { passive: true });
+// no funcionó :v
