@@ -57,3 +57,92 @@ a:hover {
 }
 
 /*    FIN PUNTO 2--    */
+
+/* UN CARRUSEL */
+.esUnCarrusel {
+  position: relative;
+  overflow: hidden;
+  margin: 40px auto;
+  /* padding: 20px; */
+  width: 100%;
+  max-width: 950px;
+  box-sizing: border-box;
+  border: 1px solid #FAFAF5;
+  border-radius: 8px;
+  background-color: #1A1205;
+
+  font-family: "Noto Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  color: #FFF5DD;
+
+  display: flex;
+  align-items: stretch;
+}
+
+.ventanaCarrusel {
+  overflow: hidden;
+  flex: 1;
+}
+
+.mostrarCarrusel {
+  display: flex;
+  gap: 12px;
+  transition: transform 0.3s ease;
+}
+
+.imagenTrabajo {
+  width: 85%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  flex-shrink: 0;
+  display: block;
+  border: 1px solid #593E00;
+  border-radius: 8px;
+}
+
+.avanzarCarrusel,
+.retrocederCarrusel {
+  background-color: #322200;
+  padding: 0 30px;
+}
+
+.retrocederCarrusel {
+  left: 0;
+}
+
+.avanzarCarrusel {
+  right: 0;
+}
+
+.avanzarCarrusel:hover,
+.retrocederCarrusel:hover {
+  opacity: 0.9;
+  border: 2px dotted rgb(253, 242, 160);
+}
+
+
+/* cosa para que se vea bien en celulares */
+@media (max-width: 768px) {
+  .esUnCarrusel {
+    margin: 16px auto;
+    padding: 12px;
+  }
+
+  .avanzarCarrusel,
+  .retrocederCarrusel {
+    width: 36px;
+    height: 36px;
+    font-size: medium;
+  }
+
+  .retrocederCarrusel {
+    left: 20px;
+  }
+
+  .avanzarCarrusel {
+    right: 20px;
+  }
+}

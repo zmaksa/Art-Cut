@@ -17,6 +17,7 @@ const lucesLED = document.getElementById("lucesLED");
 const colorLed = document.getElementById("colorLed");
 const contenedorColorLed = colorLed.parentElement;
 const btnDescargar = document.getElementById("btnDescargar");
+const vistaPrevia = document.getElementById("vistaPrevia");
 
 let imagenSubida = null;
 
@@ -84,7 +85,7 @@ function actualizarInterfaz() {
         controlImagen.style.display = "flex";
     }
 
-    contenedorColorLed.style.visibility = lucesLED.checked ? "flex" : "none";
+    contenedorColorLed.style.visibility = lucesLED.checked ? "visible" : "hidden";
     dibujar();
 }
 
@@ -230,20 +231,72 @@ function dibujar() {
 
 }
 
-inputImagen.addEventListener("change", (e) => {
-    const archivo = e.target.files[0];
-    if (!archivo) return;
+function cargarArchivoImagen(archivo) {
+    if (!archivo || !archivo.type.startsWith("image/")) return;
 
     const lector = new FileReader();
     lector.onload = (evento) => {
         const img = new Image();
         img.onload = () => {
             imagenSubida = img;
-            dibujar();
+
+            if (typeof DataTransfer !== "undefined") {
+                const dt = new DataTransfer();
+                dt.items.add(archivo);
+                inputImagen.files = dt.files;
+            }
+
+            const radioImagen = document.querySelector('input[name="seraImgOTxt"][value="imagen"]');
+            if (radioImagen && !radioImagen.checked) {
+                radioImagen.checked = true;
+                actualizarInterfaz();
+            } else {
+                dibujar();
+            }
         };
         img.src = evento.target.result;
     };
     lector.readAsDataURL(archivo);
+}
+
+inputImagen.addEventListener("change", (e) => {
+    const archivo = e.target.files[0];
+    cargarArchivoImagen(archivo);
+});
+
+let contadorArrastre = 0;
+
+document.addEventListener("dragenter", (e) => {
+    e.preventDefault();
+    if ([...e.dataTransfer.items].some(item => item.kind === "file")) {
+        contadorArrastre++;
+        vistaPrevia.classList.add("arrastrando");
+        controlImagen.classList.add("arrastrando");
+    }
+});
+
+document.addEventListener("dragover", (e) => {
+    e.preventDefault();
+    e.dataTransfer.dropEffect = "copy";
+});
+
+document.addEventListener("dragleave", (e) => {
+    e.preventDefault();
+    contadorArrastre = Math.max(0, contadorArrastre - 1);
+    if (contadorArrastre === 0) {
+        vistaPrevia.classList.remove("arrastrando");
+        controlImagen.classList.remove("arrastrando");
+    }
+});
+
+document.addEventListener("drop", (e) => {
+    e.preventDefault();
+    contadorArrastre = 0;
+    vistaPrevia.classList.remove("arrastrando");
+    controlImagen.classList.remove("arrastrando");
+
+    const archivo = e.dataTransfer.files[0];
+    cargarArchivoImagen(archivo);
 });
 
 btnDescargar.addEventListener("click", () => {
@@ -261,6 +314,7 @@ inputTexto.addEventListener("input", dibujar);
 colorDiseno.addEventListener("input", dibujar);
 lucesLED.addEventListener("change", actualizarInterfaz);
 colorLed.addEventListener("input", dibujar);
+
 
 document.fonts.ready.then(() => {
     actualizarInterfaz();

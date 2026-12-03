@@ -5,7 +5,7 @@ const form = document.querySelector('form');
 const inputNombre = document.getElementById('nombreDelUsuario');
 const inputAsunto = document.getElementById('asuntoMensaje');
 const btnWhatsApp = document.getElementById('btnWhatsApp');
-const telefono = '526331194536';
+const telefono = '526333339696';
 
 // Activa o desactiva el botón según si ambos campos tienen texto
 function validarCampos() {

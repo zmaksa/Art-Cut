@@ -18,6 +18,8 @@
   <!-- Conectar los estilos -->
   <link rel="stylesheet" href="CSS/generals.css">
   <link rel="stylesheet" href="CSS/styles.css">
+  <!-- Conectar el JS -->
+  <script src="JavaScript/inicio.js" defer></script>
 </head>
 
 <body>
@@ -42,7 +44,25 @@
     </section>
     <section id="trabajos">
       <h2>Nuestros trabajos</h2>
-      <img class="imagenTrabajo" src="imgs/PequenasExperiencia.jpg" alt="Letrero con el texto 'Pequeñas experiencias'">
+      <div class="esUnCarrusel">
+        <button type="button" class="retrocederCarrusel">&lt;</button>
+        <div class="ventanaCarrusel">
+          <div class="mostrarCarrusel">
+            <img class="imagenTrabajo" src="imgs/PequenasExperiencia.jpeg"
+              alt="Trabajo (letrero) con el texto 'Pequeñas experiencias'">
+            <img class="imagenTrabajo" src="imgs/AngieDurazo.jpeg" alt="Trabajo Angie Durazo">
+            <img class="imagenTrabajo" src="imgs/KaluFitConLed.jpeg" alt="Trabajo Kalu Fit con LED">
+            <img class="imagenTrabajo" src="imgs/KaluFitDia.jpeg" alt="Trabajo Kalu Fit de día">
+            <img class="imagenTrabajo" src="imgs/KariveKBH.jpeg" alt="Trabajo Karive KBH">
+            <img class="imagenTrabajo" src="imgs/LosSahuros.jpeg" alt="Trabajo Los Sahuros">
+            <img class="imagenTrabajo" src="imgs/PizzaLeña.jpeg" alt="Trabajo Pizza Leña">
+            <img class="imagenTrabajo" src="imgs/Seis33dental.jpeg" alt="Trabajo Seis 33 Dental">
+            <img class="imagenTrabajo" src="imgs/SmartShop.jpeg" alt="Trabajo Smart Shop">
+            <img class="imagenTrabajo" src="imgs/ZonaMovilReparaciones.jpeg" alt="Trabajo Zona Móvil Reparaciones">
+          </div>
+        </div>
+        <button type="button" class="avanzarCarrusel">&gt;</button>
+      </div>
     </section>
   </main>
 
@@ -52,5 +72,6 @@
     </p>
   </footer>
 </body>
+
 
 </html>
