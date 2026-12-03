@@ -1,10 +1,11 @@
+
+// Definir todas las varables constantes de los elementos
 const canvas = document.getElementById("lienzo");
 const ctx = canvas.getContext("2d");
 
 const radiosModo = document.querySelectorAll('input[name="seraImgOTxt"]');
 const radiosDimension = document.querySelectorAll('input[name="sera2Do3D"]');
 const radiosFuente = document.querySelectorAll('input[name="eligeFuente"]');
-const radiosUnidad = document.querySelectorAll('input[name="unidad"]');
 
 const controlTexto = document.getElementById("controlTexto");
 const controlImagen = document.getElementById("controlImagen");
@@ -210,14 +211,7 @@ function dibujarImagen(es3D, colorPrincipal, conLed, hexLed) {
     ctx.drawImage(siluetaPrincipal, x, y, w, h);
 }
 
-function dibujarEtiquetaUnidad() {
-    const unidad = document.querySelector('input[name="unidad"]:checked').value;
-    ctx.fillStyle = "rgba(255, 245, 221, 0.65)";
-    ctx.font = "500 13px 'Noto Sans', sans-serif";
-    ctx.textAlign = "right";
-    ctx.textBaseline = "bottom";
-    ctx.fillText(`Escala en: ${unidad}`, canvas.width - 16, canvas.height - 14);
-}
+
 
 function dibujar() {
     dibujarFondo();
@@ -234,7 +228,6 @@ function dibujar() {
         dibujarImagen(es3D, colorPrincipal, conLed, hexLed);
     }
 
-    dibujarEtiquetaUnidad();
 }
 
 inputImagen.addEventListener("change", (e) => {
@@ -263,7 +256,6 @@ btnDescargar.addEventListener("click", () => {
 radiosModo.forEach(r => r.addEventListener("change", actualizarInterfaz));
 radiosDimension.forEach(r => r.addEventListener("change", dibujar));
 radiosFuente.forEach(r => r.addEventListener("change", dibujar));
-radiosUnidad.forEach(r => r.addEventListener("change", dibujar));
 
 inputTexto.addEventListener("input", dibujar);
 colorDiseno.addEventListener("input", dibujar);

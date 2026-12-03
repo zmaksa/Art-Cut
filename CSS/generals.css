@@ -143,6 +143,7 @@ footer {
   width: 100%;
   margin: 0 auto;
 }
+
 footer {
   text-align: center;
 }
@@ -153,3 +154,34 @@ footer p {
 
 
 /* fin pi epagina                           ///*/
+
+/* que se vea bien el encabezado en móviles */
+@media (max-width: 768px) {
+  header {
+    padding: 12px 16px;
+    gap: 10px;
+  }
+
+  header h1 {
+    font-size: 1.4rem;
+    margin: 0;
+  }
+
+  header p {
+    font-size: 0.85rem;
+    margin: 0;
+  }
+
+  header img {
+    max-height: 40px;
+    width: auto;
+  }
+
+  main section {
+    margin: 16px auto;
+    gap: 16px;
+    padding: 0 12px;
+  }
+}
+
+p
