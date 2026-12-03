@@ -64,25 +64,26 @@
                     <canvas id="lienzo" width="600" height="400"></canvas>
                 </div>
                 <button type="button" id="btnDescargar">Descargar diseño</button>
-                </div>
+            </div>
             </div>
 
             <!-- Controles de diseño -->
             <div id="panelControles">
                 <h3>Llena los siguientes campos para generar tu diseño.</h3>
-                <fieldset>
-                    <legend>¿Con qué quiere generar su diseño?</legend>
-                    <label><input type="radio" name="seraImgOTxt" value="texto" checked required> Texto</label>
-                    <label><input type="radio" name="seraImgOTxt" value="imagen" required> Imagen</label>
-                </fieldset>
+
                 <fieldset>
                     <legend>¿Su diseño será en 2D o 3D?</legend>
-                    <label><input type="radio" name="sera2Do3D" value="en3D" checked required>3D</label>
-                    <label><input type="radio" name="sera2Do3D" value="en2D" required>2D</label>
+                    <label><input type="radio" name="sera2Do3D" value="en3D" checked>3D</label>
+                    <label><input type="radio" name="sera2Do3D" value="en2D">2D</label>
+                </fieldset>
+                <fieldset>
+                    <legend>¿Con qué quiere generar su diseño?</legend>
+                    <label><input type="radio" name="seraImgOTxt" value="texto" checked> Texto</label>
+                    <label><input type="radio" name="seraImgOTxt" value="imagen"> Imagen</label>
                 </fieldset>
                 <div id="controlTexto">
                     <label for="inputTexto">Ingrese el texto que quiere ver en su diseño.</label>
-                    <input type="text" id="inputTexto" placeholder="Art Cut" value="Art Cut">
+                    <input type="text" id="inputTexto" placeholder="Escriba aquí las letras a diseñar" value="">
                     <fieldset>
                         <legend>Elija la fuente de su texto.</legend>
                         <label for="fuenteTinos" class="tinos-bold"><input id="fuenteTinos" type="radio"

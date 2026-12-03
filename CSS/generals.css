@@ -163,18 +163,11 @@ footer p {
   }
 
   header h1 {
-    font-size: 1.4rem;
     margin: 0;
   }
 
   header p {
-    font-size: 0.85rem;
     margin: 0;
-  }
-
-  header img {
-    max-height: 40px;
-    width: auto;
   }
 
   main section {
@@ -184,4 +177,3 @@ footer p {
   }
 }
 
-p
