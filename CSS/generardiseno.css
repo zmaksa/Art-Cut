@@ -263,6 +263,7 @@ main section {
 #controlTexto,
 #controlImagen {
     min-height: 267px;
+    /* esta pequeña caja tramposa se hace grande y chiquita en teléfonos maldita caja */
     justify-content: center;
     padding: 14px;
     border: 1px solid #593E00;
@@ -281,3 +282,4 @@ main section {
     outline-offset: 4px;
     background-color: rgba(255, 179, 0, 0.08);
 }
+
