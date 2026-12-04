@@ -177,13 +177,13 @@ a:hover {
 }
 
 iframe{
-  min-height: 767px;
-  min-width: 464px;
+  min-height: 250px;
+  min-width: 100px;
 }
 
 @media (max-width: 768px) {
   iframe{
-    height:auto;
-    width: auto;
+    max-width: 600px;
+    max-height: auto;
   }
 }
