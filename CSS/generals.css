@@ -136,7 +136,21 @@ h1 {
 
 header {
   text-align: center;
+  position: relative;
 }
+.enlaceLogo{
+  display: inline-block;
+  border: none;
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  text-decoration: none;
+}
+.enlaceLogo:hover{
+  border: none;
+  filter:brightness(1.15);
+}
+
 
 /* fin encabezado                       ////*/
 
@@ -180,3 +194,10 @@ footer p {
   }
 }
 
+
+button{
+  transition: opacity 0.25s ease, transform 0.2s ease;
+}
+a{
+  transition: opacity 0.25s ease, transform 0.2s ease;
+}

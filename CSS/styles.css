@@ -36,14 +36,14 @@ a {
   /* border: 2px solid #FFB300; */
   border-radius: 5px;
   color: #f9f8f6;
-  padding: 8px 6px;
+  padding: 12px 6px;
   text-decoration: none;
   opacity: 1;
 }
 
 #linkPedidos {
   background-color: #ffb300;
-  transition: background 0.25s ease, transform 0.2s ease;
+ 
 }
 
 a:hover {
@@ -69,7 +69,8 @@ a:hover {
   box-sizing: border-box;
   border: 1px solid #FAFAF5;
   border-radius: 8px;
-  background-color: #1A1205;
+  background-color: #100a00;
+  gap: 8px;
 
   font-family: "Noto Sans", sans-serif;
   font-optical-sizing: auto;
@@ -94,6 +95,31 @@ a:hover {
   transition: transform 0.3s ease;
 }
 
+.avanzarCarrusel,
+.retrocederCarrusel {
+  background-color: #261B0A;
+  color: #ffb300dd;
+  border: none;
+  border-radius: 0;
+  padding: 0 18px;
+  align-self: stretch;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.avanzarCarrusel:hover,
+.retrocederCarrusel:hover,
+.avanzarCarrusel:focus-visible,
+.retrocederCarrusel:focus-visible {
+  background-color: #FFB300;
+  color: #100A00;
+  border-color: #FFF5DD;
+}
+
 .imagenTrabajo {
   width: 100%;
   aspect-ratio: 5 / 4;
@@ -101,31 +127,9 @@ a:hover {
   flex-shrink: 0;
   display: block;
   border: 1px solid #593E00;
-  border-radius: 8px;
+  border-radius: 0;
 }
 
-.avanzarCarrusel,
-.retrocederCarrusel {
-  background-color: #261B0A;
-  padding: 0 30px;
-  color: #FFB300;
-}
-
-.retrocederCarrusel {
-  left: 0;
-}
-
-.avanzarCarrusel {
-  right: 0;
-}
-
-.avanzarCarrusel:hover,
-.retrocederCarrusel:hover {
-  opacity: 0.9;
-  border: 2px dotted rgb(253, 242, 160);
-  background-color: #FFB300;
-  color: #100A00;
-}
 
 
 /* cosa para que se vea bien en celulares */
@@ -137,17 +141,9 @@ a:hover {
 
   .avanzarCarrusel,
   .retrocederCarrusel {
-    width: 36px;
-    height: 36px;
+    /* width: 36px;
+    height: 36px; */
     font-size: medium;
-  }
-
-  .retrocederCarrusel {
-    left: 20px;
-  }
-
-  .avanzarCarrusel {
-    right: 20px;
   }
 
   .imagenTrabajo {
