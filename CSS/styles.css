@@ -18,38 +18,12 @@ header {
 }
 
 
-.navBar {
-  display: flex;
-  flex-direction: row;
-  gap: 10px;
-  width: 100%;
-}
-
-.navBar a {
-  flex: 1;
-}
-
-
-a {
-  border: 2px solid rgba(255, 179, 0, 0.596);
-  background-color: #f8ae0025;
-  /* border: 2px solid #FFB300; */
-  border-radius: 5px;
-  color: #f9f8f6;
-  padding: 12px 6px;
-  text-decoration: none;
-  opacity: 1;
-}
 
 #linkPedidos {
   background-color: #ffb300;
 
 }
 
-a:hover {
-  border: 2px dotted rgb(253, 242, 160);
-  opacity: 0.9;
-}
 
 #linkPedidos:hover,
 #linkPedidos:focus-visible {
@@ -208,4 +182,22 @@ iframe {
   background-color: #FFB300;
   color: #100A00;
   text-decoration:underline;
+}
+
+
+#sobre-nosotros{
+  border: 1px solid #FFF5DD;
+  margin-top: 24px;
+  padding:16px;
+  border-radius: 10px;
+  box-shadow: 2px 0 10px #ffb300 ;
+
+  display: flex;
+  flex-wrap: wrap;
+}
+#quienesSomos{
+  flex:1;
+}
+#MisionVision{
+  flex:1;
 }
