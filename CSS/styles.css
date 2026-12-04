@@ -168,22 +168,44 @@ a:hover {
   background-color: #100A00;
   max-width: 340px;
 }
-.bloqueFlex{
+
+.bloqueFlex {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap:24px;
+  gap: 24px;
 }
 
-iframe{
+iframe {
   min-height: 250px;
   min-width: 100px;
 }
 
 @media (max-width: 768px) {
-  iframe{
+  iframe {
     max-width: 600px;
     max-height: auto;
   }
+}
+
+.btnFacebook {
+  display: block;
+  margin: 24px auto;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 2px solid rgba(255, 179, 0, 0.6);
+  border-radius: 6px;
+  background-color: rgba(255, 179, 0, 0.12);
+  color: #FFF5DD;
+  max-width: fit-content;
+  box-sizing: content-box;
+}
+
+.btnFacebook:hover,
+.btnFacebook:focus-visible {
+  background-color: #FFB300;
+  color: #100A00;
+  text-decoration:underline;
 }
