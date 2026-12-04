@@ -181,23 +181,32 @@ iframe {
 .btnFacebook:focus-visible {
   background-color: #FFB300;
   color: #100A00;
-  text-decoration:underline;
+  text-decoration: underline;
 }
 
 
-#sobre-nosotros{
+#sobre-nosotros {
   border: 1px solid #FFF5DD;
   margin-top: 24px;
-  padding:16px;
+  padding: 16px;
   border-radius: 10px;
-  box-shadow: 2px 0 10px #ffb300 ;
+  box-shadow: 2px 0 10px #ffb300;
 
   display: flex;
   flex-wrap: wrap;
 }
-#quienesSomos{
-  flex:1;
+
+#quienesSomos {
+  flex: 1;
 }
-#MisionVision{
-  flex:1;
+
+#MisionVision {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  
+  #sobre-nosotros{
+    display: block;
+  }
 }
