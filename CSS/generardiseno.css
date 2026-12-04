@@ -237,7 +237,7 @@ main section {
     position: absolute;
     top: -0.75em;
     left: 16px;
-    margin: 0;
+    margin: 6px 0;
     padding: 0 8px;
     background-color: #1A1205;
     color: #fafaf5;
