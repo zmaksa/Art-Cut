@@ -12,7 +12,7 @@ const controlImagen = document.getElementById("controlImagen");
 
 const inputTexto = document.getElementById("inputTexto");
 const inputImagen = document.getElementById("inputImagen");
-const colorDiseno = document.getElementById("colorDiseño");
+const colorDiseno = document.getElementById("colorDiseno");
 const lucesLED = document.getElementById("lucesLED");
 const colorLed = document.getElementById("colorLed");
 const contenedorColorLed = colorLed.parentElement;

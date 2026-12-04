@@ -237,3 +237,10 @@ button {
 a {
   transition: opacity 0.25s ease, transform 0.2s ease;
 }
+
+@media(min-width: 769px){
+
+  html{
+    font-size: 18px;
+  }
+}

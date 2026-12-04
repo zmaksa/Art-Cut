@@ -222,6 +222,41 @@ main section {
     cursor: pointer;
 }
 
+.cajaFieldset {
+    position: relative;
+    margin-top: 22px;
+    padding: 20px 18px 16px;
+    border: 1px solid #593E00;
+    border-radius: 8px;
+    background-color: #1A1205;
+    color: #fff5dd;
+    min-width: 0;
+}
+
+.legendFieldset {
+    position: absolute;
+    top: -0.75em;
+    left: 16px;
+    margin: 0;
+    padding: 0 8px;
+    background-color: #1A1205;
+    color: #fafaf5;
+    max-width: calc(100% - 32px);
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.contenidoFieldset {
+    display: block;
+    width: 56px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid rgba(255, 179, 0, 0.5);
+    border-radius: 6px;
+    background: none;
+    cursor: pointer;
+}
+
 #controlTexto,
 #controlImagen {
     min-height: 198.2px;
@@ -243,4 +278,3 @@ main section {
     outline-offset: 4px;
     background-color: rgba(255, 179, 0, 0.08);
 }
-
