@@ -58,7 +58,9 @@ a:hover {
 
 /*    FIN PUNTO 2--    */
 
-/* UN CARRUSEL */
+
+
+/* UN       CARRUSEL */
 .esUnCarrusel {
   position: relative;
   overflow: hidden;
@@ -67,7 +69,7 @@ a:hover {
   width: 100%;
   max-width: 950px;
   box-sizing: border-box;
-  border: 1px solid #FAFAF5;
+  border: 3px solid #FFF5DD;
   border-radius: 8px;
   background-color: #100a00;
   gap: 8px;
@@ -153,3 +155,35 @@ a:hover {
   }
 }
 
+
+/* Video comercial */
+.video-comercial {
+  display: block;
+  width: 100%;
+  max-width: 464px; 
+  aspect-ratio: 464 / 832;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 12px;
+  border: 3px solid #FAFAF5;
+  background-color: #100A00;
+}
+.bloqueFlex{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap:24px;
+}
+
+iframe{
+  min-height: 767px;
+  min-width: 464px;
+}
+
+@media (max-width: 768px) {
+  iframe{
+    height:auto;
+    width: auto;
+  }
+}
