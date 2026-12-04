@@ -109,7 +109,7 @@ img {
   text-align: justify;
 }
 
-.a-la-izquierda{
+.a-la-izquierda {
   text-align: left;
 }
 
@@ -138,7 +138,8 @@ header {
   text-align: center;
   position: relative;
 }
-.enlaceLogo{
+
+.enlaceLogo {
   display: inline-block;
   border: none;
   background-color: transparent;
@@ -146,9 +147,10 @@ header {
   border-radius: 0;
   text-decoration: none;
 }
-.enlaceLogo:hover{
+
+.enlaceLogo:hover {
   border: none;
-  filter:brightness(1.15);
+  filter: brightness(1.15);
 }
 
 
@@ -167,6 +169,36 @@ footer {
 
 footer p {
   font-size: 0.9rem;
+}
+
+.footer-contacto {
+  padding: 16px;
+}
+
+.footer-linea {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px 22px;
+  margin: 0;
+  color: #FFF5DD;
+}
+
+.footer-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-item .icono-footer {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  color: #FFB300;
+  fill: currentColor;
+  flex-shrink: 0;
 }
 
 
@@ -195,9 +227,10 @@ footer p {
 }
 
 
-button{
+button {
   transition: opacity 0.25s ease, transform 0.2s ease;
 }
-a{
+
+a {
   transition: opacity 0.25s ease, transform 0.2s ease;
 }
