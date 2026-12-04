@@ -223,24 +223,27 @@ main section {
 }
 
 .cajaFieldset {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
     position: relative;
-    margin-top: 22px;
-    padding: 20px 18px 16px;
+    margin-top: 16px;
+    padding: 0 18px 16px;
     border: 1px solid #593E00;
     border-radius: 8px;
     background-color: #1A1205;
     color: #fff5dd;
     min-width: 0;
+    box-sizing: border-box;
 }
 
 .legendFieldset {
-    position: absolute;
-    top: -0.75em;
-    left: 16px;
-    margin: 6px 0;
+    margin: -0.75em 0 0 16px;
     padding: 0 8px;
     background-color: #1A1205;
     color: #fafaf5;
+    line-height: 1.3;
     max-width: calc(100% - 32px);
     box-sizing: border-box;
     cursor: pointer;
