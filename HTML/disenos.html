@@ -47,6 +47,7 @@
 
     <!-- Conectar el JS -->
     <script src="../JavaScript/disenos.js" defer></script>
+    <script src="../JavaScript/generals.js" defer></script>
 
 
     <!-- Poner información extra cuando se mande el enlace por whatsap y asi -->
@@ -71,9 +72,8 @@
     </header>
     <main>
         <section>
-
             <!-- Vista previa del diseño -->
-            <div id="vistaPrevia">
+            <div id="vistaPrevia" class="bloqueConFondoSVG">
                 <div class="marcoCanvas">
                     <canvas id="lienzo" width="600" height="400"></canvas>
                 </div>
@@ -82,7 +82,7 @@
             </div>
 
             <!-- Controles de diseño -->
-            <div id="panelControles">
+            <div id="panelControles" class="bloqueConFondoSVG">
                 <h3>Llena los siguientes campos para generar tu diseño.</h3>
 
                 <fieldset>
